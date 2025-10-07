@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="packages.dtd" type="application/xml-dtd"?>
+<?xml-stylesheet href="packages.css" type="text/css"?>
+<packages>
+    <package needsCompilation="yes">
+        <name>abctools</name>
+        <published>2025-07-25</published>
+        <maintainer>
+            <fullName>Matt Nunes</fullName>
+            <email>nunesrpackages@gmail.com</email>
+        </maintainer>
+        <imports>
+            <import>methods</import>
+        </imports>
+    </package>
+    <package needsCompilation="no">
+        <name>abima</name>
+        <published>2024-10-25</published>
+        <maintainer>
+            <fullName>Canyi Chen</fullName>
+            <email>cychen.stats@outlook.com</email>
+        </maintainer>
+        <imports>
+            <import>boot</import>
+            <import>stats</import>
+        </imports>
+    </package>
+    <package needsCompilation="no">
+        <name>abind</name>
+        <published>2024-09-12</published>
+        <maintainer>
+            <fullName>Tony Plate</fullName>
+            <email>tplate@acm.org</email>
+        </maintainer>
+        <imports>
+            <import>methods</import>
+            <import>utils</import>
+        </imports>
+    </package>
+    <package needsCompilation="no">
+        <name>ABACUS</name>
+        <published>2019-09-20</published>
+        <maintainer>
+            <fullName>Mintu Nath</fullName>
+            <email>dr.m.nath@gmail.com</email>
+        </maintainer>
+        <imports>
+            <import>ggplot2</import>
+            <import>shiny</import>
+        </imports>
+    </package>
+    <package needsCompilation="no">
+        <name>AATtools</name>
+        <published>2024-08-16</published>
+        <maintainer>
+            <fullName>Sercan Kahveci</fullName>
+            <email>sercan.kahveci@plus.ac.at</email>
+        </maintainer>
+        <imports>
+            <import>magrittr</import>
+            <import>dplyr</import>
+            <import>doParallel</import>
+            <import>foreach</import>
+            <import>magrittr</import>
+        </imports>
+    </package>
+</packages>

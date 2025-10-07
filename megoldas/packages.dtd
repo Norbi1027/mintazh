@@ -1,0 +1,12 @@
+<!ELEMENT packages (package*)>
+<!ELEMENT package (name, published, maintainer, imports)>
+<!ATTLIST package 
+    needsCompilation (yes | no) #REQUIRED
+>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT published (#PCDATA)>
+<!ELEMENT maintainer (fullName, email)>
+<!ELEMENT fullName (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT imports (import*)>
+<!ELEMENT import (#PCDATA)>
